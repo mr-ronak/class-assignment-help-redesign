@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+{% block title %}Assignment Orders — Class Assignment Help{% endblock %}
+{% block content %}
+<section class="page-hero compact">
+    <div class="container"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="{% url 'content:home' %}">Home</a><span>/</span><a href="{% url 'learners:index' %}">My Account</a><span>/</span><span aria-current="page">Orders</span></nav><div class="eyebrow"><span></span> Customer module</div><h1>Assignment Orders</h1><p>A placeholder for future request and order management.</p></div>
+</section>
+<section class="section module-section">
+    <div class="container">
+        <div class="empty-state reveal"><div class="empty-illustration"><svg viewBox="0 0 420 260" aria-hidden="true"><rect x="65" y="32" width="290" height="196" rx="22" fill="var(--surface)" stroke="var(--border)" stroke-width="2"/><rect x="94" y="64" width="232" height="38" rx="10" fill="var(--surface-soft)"/><circle cx="116" cy="83" r="8" fill="#2563eb"/><rect x="136" y="78" width="118" height="8" rx="4" fill="var(--border)"/><rect x="94" y="122" width="232" height="74" rx="14" fill="var(--surface-soft)"/><path d="M210 145v28M196 159h28" stroke="#64748b" stroke-width="5" stroke-linecap="round"/></svg></div><div><span class="empty-chip">No records yet</span><h2>Assignment requests will appear here</h2><p>Real orders and customer records are not available in this milestone.</p><a class="button button-primary" href="{% url 'learners:index' %}">← Back to account</a></div></div>
+        <div class="workflow-panel reveal"><div class="section-heading"><div><div class="eyebrow"><span></span> Planned workflow</div><h2>Future order lifecycle</h2></div></div><div class="status-grid"><article><span class="status-dot blue"></span><h3>Draft</h3><p>The initial requirements stage.</p></article><article><span class="status-dot amber"></span><h3>Under review</h3><p>Requirements are being checked.</p></article><article><span class="status-dot violet"></span><h3>In progress</h3><p>Planned work is underway.</p></article><article><span class="status-dot green"></span><h3>Completed</h3><p>The request reaches its final stage.</p></article></div></div>
+    </div>
+</section>
+{% endblock %}

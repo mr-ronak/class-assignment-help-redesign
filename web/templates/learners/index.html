@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+{% block title %}My Account — Class Assignment Help{% endblock %}
+{% block content %}
+<section class="page-hero">
+    <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="{% url 'content:home' %}">Home</a><span>/</span><span aria-current="page">My Account</span></nav>
+        <div class="page-hero-grid">
+            <div class="reveal"><div class="eyebrow"><span></span> Customer workspace</div><h1>My Account</h1><p>A dedicated account area for the future customer experience. Authentication is not available in this milestone.</p><div class="status-banner"><span></span><div><strong>Development status</strong><p>Account functionality is planned for a future milestone.</p></div></div></div>
+            <div class="page-illustration reveal" aria-hidden="true"><svg viewBox="0 0 420 260"><rect x="62" y="36" width="296" height="188" rx="22" fill="var(--surface)" stroke="var(--border)" stroke-width="2"/><circle cx="210" cy="105" r="38" fill="#2563eb" opacity=".12"/><circle cx="210" cy="105" r="20" fill="#2563eb"/><path d="M210 105v48M210 153c-40 0-72 22-72 48h144c0-26-32-48-72-48Z" fill="var(--surface)"/><rect x="132" y="176" width="156" height="10" rx="5" fill="var(--border)"/><rect x="154" y="196" width="112" height="8" rx="4" fill="var(--border)"/></svg></div>
+        </div>
+    </div>
+</section>
+<section class="section module-section">
+    <div class="container">
+        <div class="module-grid">
+            <article class="module-card reveal"><div class="module-icon blue"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M5 21a7 7 0 0 1 14 0"/></svg></div><h2>Registration preview</h2><p>Future account creation will provide a profile for the customer workspace.</p><span class="development-chip">Preview only</span></article>
+            <article class="module-card reveal"><div class="module-icon violet"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="14" rx="2"/><circle cx="12" cy="11" r="3"/><path d="M8 16h8"/></svg></div><h2>Login preview</h2><p>Customer authentication will be introduced after the backend is implemented.</p><span class="development-chip">Not available</span></article>
+            <article class="module-card reveal"><div class="module-icon cyan"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="3"/><path d="M6 21v-3a6 6 0 0 1 12 0v3M4 9H2M22 9h-2"/></svg></div><h2>Profile management</h2><p>Planned profile details and preferences will live in this customer area.</p><span class="development-chip">Future capability</span></article>
+        </div>
+        <div class="module-links reveal">
+            <a class="module-link-card" href="{% url 'orders:index' %}"><div><small>Module 01</small><h2>Assignment orders</h2><p>View the planned order dashboard and workflow.</p></div><span>→</span></a>
+            <a class="module-link-card" href="{% url 'payments:index' %}"><div><small>Module 02</small><h2>Payment management</h2><p>Review the future billing and transaction interface.</p></div><span>→</span></a>
+        </div>
+    </div>
+</section>
+{% endblock %}

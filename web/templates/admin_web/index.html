@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+{% block title %}Dashboard — Class Assignment Help{% endblock %}
+{% block content %}
+<section class="dashboard-shell">
+    <aside class="admin-sidebar" aria-label="Dashboard navigation"><a class="admin-brand" href="{% url 'content:home' %}"><span>CA</span><strong>Dashboard</strong></a><nav><a class="active" href="{% url 'admin_web:index' %}"><span>⌂</span>Overview</a><a href="{% url 'learners:index' %}"><span>♙</span>Customers</a><a href="{% url 'orders:index' %}"><span>▦</span>Assignment Orders</a><a href="{% url 'payments:index' %}"><span>◎</span>Payments</a><a href="{% url 'enquiries:index' %}"><span>◇</span>Enquiries</a><hr><a href="{% url 'admin:index' %}"><span>⚙</span>Django Admin ↗</a></nav></aside>
+    <div class="admin-main">
+        <header class="admin-header"><div><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="{% url 'content:home' %}">Home</a><span>/</span><span>Dashboard</span></nav><h1>Administration Overview</h1></div><span class="admin-status"><i></i> Development mode</span></header>
+        <div class="admin-content">
+            <div class="admin-alert"><span>i</span><div><strong>Dashboard placeholder</strong><p>Module management controls are intentionally unavailable in this milestone.</p></div></div>
+            <div class="admin-cards"><article><div class="admin-card-top"><span class="module-icon blue">♙</span><small>Module</small></div><h2>Customers</h2><strong>—</strong><p>Authentication not implemented</p></article><article><div class="admin-card-top"><span class="module-icon violet">▦</span><small>Module</small></div><h2>Assignment Orders</h2><strong>—</strong><p>Management not implemented</p></article><article><div class="admin-card-top"><span class="module-icon cyan">◎</span><small>Module</small></div><h2>Payments</h2><strong>—</strong><p>Gateway not connected</p></article><article><div class="admin-card-top"><span class="module-icon amber">◇</span><small>Module</small></div><h2>Contact Enquiries</h2><strong>—</strong><p>Submission not implemented</p></article><article><div class="admin-card-top"><span class="module-icon green">A</span><small>Content</small></div><h2>Services</h2><strong>Not available yet</strong><p>Static presentation only</p></article><article><div class="admin-card-top"><span class="module-icon rose">$</span><small>Business</small></div><h2>Pricing</h2><strong>Not available yet</strong><p>No pricing has been configured</p></article></div>
+            <div class="admin-empty"><div><span class="empty-chip">No recent activity</span><h2>Platform activity will appear here</h2><p>There are no real customer or transaction records in this demonstration milestone.</p></div><a class="button button-outline" href="{% url 'admin:index' %}" target="_blank" rel="noopener">Open Django Administration ↗</a></div>
+        </div>
+    </div>
+</section>
+{% endblock %}
