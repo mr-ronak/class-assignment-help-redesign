@@ -1,93 +1,99 @@
 # Class Assignment Help Redesign
 
-### A modular Django foundation for a modern academic support platform
+## Project Title and Overview
 
-Class Assignment Help Redesign is a Week 1 project foundation built with Django. It establishes the project structure, initial public-facing frontend and separate application modules for future customer and administrative workflows.
+Class Assignment Help Redesign is a modular academic support platform under
+active development. The project provides a Django foundation and a public
+frontend concept for organizing academic guidance, learning resources, and
+future customer workflows.
 
-> **Development status:** This repository represents an initial development milestone. Several pages are frontend placeholders; the platform is not a production-ready business service.
+The current release covers the Week 1 project foundation and the Week 2
+frontend redesign. Login, registration, order submission, payment processing,
+and contact enquiry processing are not operational features.
 
 ## Table of Contents
 
-- [Project Overview](#project-overview)
-- [Current Milestone](#current-milestone)
-- [Technology Stack](#technology-stack)
-- [Implemented Features](#implemented-features)
-- [Project Architecture](#project-architecture)
-- [Application Modules](#application-modules)
-- [URL Routes](#url-routes)
-- [Local Installation Guide](#local-installation-guide)
-- [Environment Configuration](#environment-configuration)
-- [Database Initialization](#database-initialization)
-- [Running the Project](#running-the-project)
-- [Automated Testing](#automated-testing)
-- [Security and Access Control](#security-and-access-control)
-- [Frontend Design](#frontend-design)
-- [Current Limitations](#current-limitations)
-- [Potential Future Development](#potential-future-development)
-- [Developer Information](#developer-information)
+1. [Project Title and Overview](#project-title-and-overview)
+2. [Development Milestones](#development-milestones)
+3. [Technology Stack](#technology-stack)
+4. [Project Architecture](#project-architecture)
+5. [Website Pages and URL Routes](#website-pages-and-url-routes)
+6. [Frontend Design System](#frontend-design-system)
+7. [Homepage Features](#homepage-features)
+8. [Reusable Template Architecture](#reusable-template-architecture)
+9. [Local Development Setup](#local-development-setup)
+10. [Testing and Quality Assurance](#testing-and-quality-assurance)
+11. [Security Practices](#security-practices)
+12. [Current Limitations](#current-limitations)
+13. [Future Development](#future-development)
+14. [Developer Information](#developer-information)
 
-## Project Overview
+## Development Milestones
 
-The project establishes a modular Django foundation for an academic support platform. Public content, customer-facing pages and administrative pages are separated into six Django applications, with shared templates and static assets under the `web/` project.
+### Week 1 — Django Foundation
 
-The current milestone focuses on project initialization, application structure, the frontend foundation and automated tests. It does not implement the platform's future business workflows.
+Week 1 established the project structure and initial application foundation:
 
-## Current Milestone
+- Initialized the Django project and configuration.
+- Created and registered six modular Django applications.
+- Configured root and namespaced application URL routes.
+- Configured SQLite for local development.
+- Added environment-based settings for the Django secret key, debug mode, and
+  allowed hosts.
+- Established shared Django templates and an initial public frontend.
+- Configured static and media file locations.
+- Added an automated test suite covering project configuration, pages,
+  routes, and access controls.
 
-**Week 1 — Project Initialization and Folder Structure**
+The Week 1 verification record reported 35 passing tests. This is a
+historical Week 1 result, not a test result for the current Week 2
+implementation.
 
-Completed objectives include:
+### Week 2 — Common Layout and Public Frontend
 
-- Initialize the Django project and its configuration.
-- Create six custom Django applications and register them.
-- Establish named routes for the public site and application modules.
-- Create a shared template and static-asset structure.
-- Build an initial responsive public homepage and module placeholders.
-- Configure environment-based secret loading, SQLite, static files and media files.
-- Add automated tests for configuration, public pages, routes and access controls.
+Week 2 extends the public frontend and shared template architecture:
+
+- Added a reusable header include around the shared navigation.
+- Updated the common base layout and footer.
+- Redesigned the homepage while preserving its section anchors.
+- Added dedicated public Services and Pricing pages.
+- Improved the public customer account overview.
+- Added separate Login and Register placeholder pages.
+- Added responsive layouts and navigation behavior for desktop, tablet, and
+  mobile widths.
+- Extended the existing light and dark themes and frontend design tokens.
+- Improved navigation state, keyboard focus handling, and FAQ disclosure
+  behavior.
+
+The service categories and workspace illustrations describe planned
+functionality. Pricing information remains pending company details.
 
 ## Technology Stack
 
 | Technology | Version / Type | Purpose |
 | --- | --- | --- |
 | Python | 3.13.7 | Application runtime |
-| Django | 5.2.20 | Web framework, routing, templates and authentication primitives |
-| SQLite | Included with Python | Local development database |
-| Django Template Language | Django 5.2 | Server-rendered page templates |
-| HTML5 | — | Semantic page structure |
-| CSS3 | — | Responsive layouts, themes and presentation |
-| Vanilla JavaScript | — | Lightweight frontend interactions |
-| SVG | — | Original lightweight interface illustrations and favicon |
-| python-dotenv | 1.2.5 | Load local environment variables from `.env` |
+| Django | 5.2.20 | Web framework, routing, templates, authentication middleware, and admin |
+| SQLite | Python standard distribution | Local development database |
+| Django Template Language | Django 5.2 | Server-rendered templates and template inheritance |
+| HTML | HTML5 | Semantic page structure |
+| CSS | CSS3 | Responsive layout, themes, and component styling |
+| JavaScript | Vanilla JavaScript | Navigation, theme, FAQ, and scroll interactions |
+| SVG | Inline SVG and local SVG | Interface illustrations and favicon |
+| python-dotenv | 1.2.5 | Load local environment variables |
 | asgiref | 3.14.0 | ASGI support dependency |
 | sqlparse | 0.6.1 | SQL parsing dependency used by Django |
-| tzdata | 2026.6 | Time-zone data dependency |
-| Git and GitHub | — | Version control and repository hosting |
+| tzdata | 2026.6 | Time-zone data |
 
-The exact Python package pins are listed in [`requirements.txt`](requirements.txt).
-
-## Implemented Features
-
-- Modular Django project with six custom applications.
-- Responsive public homepage and shared template inheritance.
-- Customer accounts landing-page placeholder.
-- Assignment orders page placeholder.
-- Staff-restricted administration dashboard placeholder.
-- Payment management page placeholder.
-- Contact enquiries page placeholder.
-- Light and dark frontend themes.
-- Responsive navigation and an accessible FAQ accordion.
-- Scroll reveal and other lightweight interface animations.
-- Static and media configuration.
-- Environment-based Django secret configuration.
-- Authentication-based restrictions on orders and payments, plus staff-only dashboard access.
-- Automated Django test suite for initialization, page rendering and access control.
-
-Placeholder pages describe planned capability and do not represent working business functionality.
+Pinned Python dependencies are listed in [`requirements.txt`](requirements.txt).
+The frontend does not require a JavaScript package manager or external
+frontend framework.
 
 ## Project Architecture
 
-The source tree below omits local-only files such as `.env`, virtual environments, Python caches and the SQLite database. Generated `staticfiles/` output is also excluded.
+The repository separates the Django application (`web/`) from reserved API
+placeholders (`api/`). Local-only files such as `.env`, `.venv/`, and the
+SQLite database are not shown in this tree.
 
 ```text
 class-assignment-help-redesign/
@@ -97,101 +103,204 @@ class-assignment-help-redesign/
 ├── requirements.txt
 ├── api/
 │   ├── app_admin/
-│   │   └── .gitkeep
 │   ├── authentication/
-│   │   └── .gitkeep
 │   ├── enquiries/
-│   │   └── .gitkeep
 │   └── resources/
-│       └── .gitkeep
 └── web/
     ├── manage.py
     ├── config/
-    │   ├── __init__.py
     │   ├── asgi.py
-    │   ├── .gitkeep
     │   ├── settings.py
     │   ├── urls.py
     │   └── wsgi.py
     ├── apps/
-    │   ├── __init__.py
     │   ├── admin_web/
-    │   │   └── .gitkeep
     │   ├── content/
-    │   │   └── .gitkeep
     │   ├── enquiries/
-    │   │   └── .gitkeep
     │   ├── learners/
-    │   │   └── .gitkeep
     │   ├── orders/
     │   └── payments/
+    │       # Each app contains admin.py, apps.py, models.py, tests.py,
+    │       # urls.py, views.py, and migrations/__init__.py.
     ├── templates/
-    │   ├── .gitkeep
     │   ├── base.html
     │   ├── includes/
     │   │   ├── footer.html
+    │   │   ├── header.html
     │   │   └── navbar.html
     │   ├── admin_web/index.html
-    │   ├── content/home.html
+    │   ├── content/
+    │   │   ├── home.html
+    │   │   ├── pricing.html
+    │   │   └── services.html
     │   ├── enquiries/index.html
-    │   ├── learners/index.html
+    │   ├── learners/
+    │   │   ├── index.html
+    │   │   ├── login.html
+    │   │   └── register.html
     │   ├── orders/index.html
     │   └── payments/index.html
     ├── static/
-    │   ├── .gitkeep
     │   ├── css/style.css
-    │   ├── images/
-    │   │   ├── .gitkeep
-    │   │   └── favicon.svg
+    │   ├── images/favicon.svg
     │   └── js/main.js
     └── media/
-        └── .gitkeep
 ```
 
-Each custom application directory contains `admin.py`, `apps.py`, `models.py`, `tests.py`, `urls.py`, `views.py` and a `migrations/` package.
+The six Django applications have the following responsibilities:
 
-The `api/` directories are reserved for possible future API implementation. They currently contain directory placeholders rather than API functionality.
-
-## Application Modules
-
-| Application | Responsibility | Current status |
+| Application | Responsibility | Current implementation |
 | --- | --- | --- |
-| `content` | Public homepage and platform information | Initial public page implemented |
-| `learners` | Customer account area | Public placeholder; customer authentication workflows are not implemented |
-| `orders` | Customer assignment-order area | Placeholder protected by Django login requirement |
-| `admin_web` | Application-specific administration dashboard | Placeholder protected to staff users |
-| `payments` | Customer payment-management area | Placeholder protected by Django login requirement |
-| `enquiries` | Public contact and enquiry information | Placeholder; enquiry processing is not implemented |
+| `content` | Public website content | Homepage, planned Services page, and Pricing information page |
+| `learners` | Customer-facing account entry points | Public account overview and Login/Register placeholders |
+| `orders` | Customer order area | Placeholder protected by Django's login requirement |
+| `admin_web` | Application administration dashboard | Placeholder restricted to staff users |
+| `payments` | Customer payment area | Placeholder protected by Django's login requirement |
+| `enquiries` | Public contact information | Public placeholder; it does not process enquiries |
 
-## URL Routes
+The `api/` directories are reserved placeholders. API endpoints and API
+functionality have not been implemented.
 
-| URL | Django URL name | Access |
+## Website Pages and URL Routes
+
+| Page | URL | Django URL name | Access |
+| --- | --- | --- | --- |
+| Home | `/` | `content:home` | Public |
+| Services | `/services/` | `content:services` | Public; proposed categories |
+| Pricing | `/pricing/` | `content:pricing` | Public; official pricing pending |
+| Account Overview | `/accounts/` | `learners:index` | Public placeholder |
+| Login | `/accounts/login/` | `learners:login` | Public placeholder |
+| Register | `/accounts/register/` | `learners:register` | Public placeholder |
+| Orders | `/orders/` | `orders:index` | Authenticated users |
+| Payments | `/payments/` | `payments:index` | Authenticated users |
+| Contact | `/contact/` | `enquiries:index` | Public placeholder |
+| Admin Dashboard | `/dashboard/` | `admin_web:index` | Active staff users |
+| Django Administration | `/admin/` | `admin:index` | Django admin authorization |
+
+The Login and Register routes render information pages only. Anonymous
+requests to `/orders/` and `/payments/` are redirected to the public account
+overview with a `next` parameter; the placeholders do not authenticate users
+or process that parameter. The dashboard uses a staff-only access decorator.
+Django Administration uses Django's built-in authorization.
+
+## Frontend Design System
+
+### Brand and theme colors
+
+The design uses centralized CSS custom properties in
+[`web/static/css/style.css`](web/static/css/style.css).
+
+| Role | Light theme / brand | Dark theme |
 | --- | --- | --- |
-| `/` | `content:home` | Public |
-| `/accounts/` | `learners:index` | Public account landing page; not a login endpoint |
-| `/orders/` | `orders:index` | Authenticated users |
-| `/dashboard/` | `admin_web:index` | Active staff users |
-| `/payments/` | `payments:index` | Authenticated users |
-| `/contact/` | `enquiries:index` | Public |
-| `/admin/` | `admin:index` | Django administration; requires an authorized staff account |
+| Primary blue | `#2563EB` | `#2563EB` |
+| Electric blue | `#3B82F6` | `#3B82F6` |
+| Violet | `#7C3AED` | `#7C3AED` |
+| Sky blue | `#38BDF8` | `#38BDF8` |
+| Cyan accent | `#06B6D4` | `#06B6D4` |
+| Main surface | `#FFFFFF` | `#111827` |
+| Soft surface | `#F8FAFC` | `#172033` |
+| Primary text | `#0F172A` | `#F1F5F9` |
+| Secondary text | `#475569` | `#94A3B8` |
+| Border | `#E2E8F0` | `#273449` |
+| Navy brand surface | `#0B1120` | `#0B1120` |
 
-Anonymous requests to `/orders/` and `/payments/` are redirected to `/accounts/`. The customer login and registration workflows are not yet implemented, so these routes do not provide a way to create or authenticate a customer account.
+The homepage hero uses a deep navy treatment (`#080D19`). Gradients are used
+selectively for emphasis and calls to action.
 
-## Local Installation Guide
+### Typography and reusable components
 
-The following commands are for **Windows Command Prompt (CMD)**. Choose any suitable local parent directory; the project does not require a particular absolute path.
+The typography stack starts with Inter and falls back to system sans-serif
+fonts; the project does not download fonts from a CDN. Responsive headings
+use `clamp()`. Shared styles cover buttons, breadcrumbs, service and feature
+cards, status notices, process steps, FAQ items, account entry cards, and
+call-to-action sections.
 
-1. Clone the repository:
+### Responsive behavior and navigation
+
+The CSS includes breakpoints at 1200px, 1024px, 768px, 560px, 480px, and
+380px; the layout has a 320px minimum viewport width. The mobile navigation
+appears at 768px and includes an expanded state, Escape-to-close behavior,
+link selection handling, and scroll locking while open. Current route and
+homepage section states are reflected through active styling and
+`aria-current`.
+
+### Themes, motion, and accessibility
+
+The initial theme follows the saved preference or the operating-system color
+scheme. The theme control updates and stores the selected preference. CSS and
+JavaScript provide hover transitions, hero/reveal animations, a restrained
+floating illustration, and FAQ disclosure behavior. Reduced-motion
+preferences are respected.
+
+The shared layout includes a skip link and semantic main landmark. Navigation
+and FAQ controls use native links/buttons, visible focus styling, and
+appropriate ARIA state. FAQ answers remain available when JavaScript is
+disabled. This documentation does not claim formal WCAG certification.
+
+### SVG assets
+
+[`web/static/images/favicon.svg`](web/static/images/favicon.svg) is the local
+SVG image asset. Homepage and page illustrations are rendered with inline SVG
+and CSS; the project does not use remote image hotlinks.
+
+## Homepage Features
+
+The homepage is implemented in
+[`web/templates/content/home.html`](web/templates/content/home.html) and
+contains:
+
+1. A compact development announcement.
+2. The “Learn Smarter. Grow Further. Achieve More.” hero, with Login,
+   Register, Services, and protected order-area entry links.
+3. A platform introduction and planned platform highlights.
+4. Proposed academic service categories.
+5. Platform design goals and benefits.
+6. A four-step planned workflow.
+7. A clearly labelled conceptual customer workspace preview.
+8. A Pricing CTA stating that official pricing is pending.
+9. An FAQ preview.
+10. Final Register, Login, and Contact calls to action.
+
+The service categories and workflow describe planned capabilities. The
+customer workspace is illustrative; there are no real customer records.
+Account authentication, order submission, and enquiry processing are not
+provided by these homepage sections.
+
+## Reusable Template Architecture
+
+Pages inherit from `base.html`, which provides the document shell, static
+asset references, theme initialization, skip link, main landmark, shared
+header, footer, and back-to-top control:
+
+```text
+base.html
+├── includes/header.html
+│   └── includes/navbar.html
+├── Page content block
+└── includes/footer.html
+```
+
+The header include owns the semantic site header and composes the navigation
+include. Public and application pages extend the same base template and fill
+its content block. Shared components keep branding and navigation consistent
+and reduce duplicated layout markup.
+
+## Local Development Setup
+
+The following instructions are for **Windows Command Prompt (CMD)**. They
+describe local setup; no commands were executed while updating this README.
+
+1. Clone the repository and enter its directory:
 
    ```bat
    git clone https://github.com/mr-ronak/class-assignment-help-redesign.git
+   cd class-assignment-help-redesign
    ```
 
-2. Enter the cloned project and select the Week 1 branch:
+2. Select the Week 2 development branch:
 
    ```bat
-   cd class-assignment-help-redesign
-   git checkout feature/week-1-django-initialization
+   git checkout feature/week-2-common-layout-homepage-redesign
    ```
 
 3. Create and activate a Python 3.13 virtual environment:
@@ -207,7 +316,7 @@ The following commands are for **Windows Command Prompt (CMD)**. Choose any suit
    python -m pip install -r requirements.txt
    ```
 
-5. Create the local environment file:
+5. Create the local environment file from the example:
 
    ```bat
    copy .env.example .env
@@ -219,132 +328,145 @@ The following commands are for **Windows Command Prompt (CMD)**. Choose any suit
    python -c "from django.core.management.utils import get_random_secret_key; print(get_random_secret_key())"
    ```
 
-   Open the local `.env` file in an editor. Replace the example secret with the generated value and set the local development variables described below.
+   Edit the local `.env` file and replace the example secret with the
+   generated value. Use local-development settings such as:
 
-7. Apply database migrations:
+   ```dotenv
+   DJANGO_SECRET_KEY=<replace-with-a-unique-generated-secret>
+   DJANGO_DEBUG=True
+   DJANGO_ALLOWED_HOSTS=localhost,127.0.0.1
+   ```
+
+   Do not commit the real `.env` file or share its secret.
+
+7. Apply migrations and optionally create a local administrator:
 
    ```bat
    python web\manage.py migrate
-   ```
-
-8. Optionally create a local Django administration user:
-
-   ```bat
    python web\manage.py createsuperuser
    ```
 
-   Enter credentials locally when prompted. Do not put administrator credentials in this repository or in this README.
-
-9. Start the local development server:
+8. Start the development server:
 
    ```bat
    python web\manage.py runserver
    ```
 
-## Environment Configuration
+   The local site is normally available at
+   [http://127.0.0.1:8000/](http://127.0.0.1:8000/).
 
-Django settings load `.env` from the repository root. Create it from `.env.example` and configure these values for local development:
+## Testing and Quality Assurance
 
-```dotenv
-DJANGO_SECRET_KEY=<replace-with-a-unique-generated-secret>
-DJANGO_DEBUG=True
-DJANGO_ALLOWED_HOSTS=localhost,127.0.0.1
-```
+### Automated tests
 
-| Variable | Purpose |
+The existing suite contains 35 tests across the six applications:
+
+| Application test module | Test count | Main coverage |
+| --- | ---: | --- |
+| `apps.content` | 13 | Configuration, routes, templates, static assets, homepage, and public-page responses |
+| `apps.learners` | 3 | Public account overview and placeholder content |
+| `apps.orders` | 5 | Anonymous redirect, protected content, authenticated access, and template |
+| `apps.admin_web` | 5 | Staff restrictions and Django admin route |
+| `apps.payments` | 5 | Anonymous redirect, protected content, authenticated access, and template |
+| `apps.enquiries` | 4 | Public contact placeholder, shared layout, and links |
+| **Total** | **35** | |
+
+On 30 December 2026, the existing Week 1 automated regression suite was
+successfully executed against the Week 2 implementation:
+
+| Verification | Result |
 | --- | --- |
-| `DJANGO_SECRET_KEY` | Django cryptographic signing key; replace the example value with a unique generated secret |
-| `DJANGO_DEBUG` | Enables development diagnostics when set to `True`; use `False` outside local development |
-| `DJANGO_ALLOWED_HOSTS` | Comma-separated host names accepted by Django, such as `localhost,127.0.0.1` |
+| Existing automated regression tests | 35 |
+| Passed | 35 |
+| Failed | 0 |
+| Pass rate | 100% |
+| Execution time | 7.345 seconds |
+| Django system check | No issues identified |
+| Python dependency check | No broken requirements found |
+| Migration check | No changes detected |
+| Tracked code whitespace check | Passed |
+| Sensitive files | `.env`, `.venv`, and `web/db.sqlite3` are ignored and not tracked |
 
-The secret-generation command in the installation steps uses Django's built-in `get_random_secret_key()` utility. Keep the resulting value private. The actual `.env` file must never be committed or shared; `.gitignore` excludes it. `DEBUG=True` is intended for local development only.
+No additional Week 2 automated tests were created. The automated regression
+suite does not verify visual appearance, browser responsiveness, or
+JavaScript interactions.
 
-## Database Initialization
-
-SQLite is currently configured for local development. From the repository root, apply migrations and inspect their status with:
-
-```bat
-python web\manage.py migrate
-python web\manage.py showmigrations
-```
-
-The Week 1 verification reported that **18 database migrations were successfully applied**.
-
-## Running the Project
-
-From the repository root, with the virtual environment active and `.env` configured:
-
-```bat
-python web\manage.py runserver
-```
-
-Open the local homepage at [http://127.0.0.1:8000/](http://127.0.0.1:8000/).
-
-## Automated Testing
-
-Run the application test suite from the repository root using Windows CMD:
+For future runs, execute the Django system check and application test suite
+from the repository root with Windows CMD:
 
 ```bat
 cd web
+python manage.py check
 python manage.py test apps.content apps.learners apps.orders apps.admin_web apps.payments apps.enquiries --verbosity 2
 cd ..
 ```
 
-**Verified Week 1 results:** 35 tests passed, 0 failures, 0 errors; execution time was 7.178 seconds. The Django system check reported no issues, and the development server started successfully.
+The project uses Django's test runner; running these commands is left to the
+developer.
 
-| Application | Tests |
-| --- | ---: |
-| Content | 13 |
-| Learners | 3 |
-| Orders | 5 |
-| Admin Web | 5 |
-| Payments | 5 |
-| Enquiries | 4 |
-| **Total** | **35** |
+### Manual quality assurance
 
-Django's test runner creates and uses a separate temporary test database; these tests do not use the developer's local database for test records.
+The developer confirmed that all **28 of 28 Week 2 manual frontend checklist
+items** were completed. Manual review covers the frontend and access-control
+areas below; these checks are distinct from the automated regression suite:
 
-## Security and Access Control
+- Homepage and public pages at desktop, tablet, and narrow-mobile widths,
+  including 1920, 1440, 1280, 1024, 768, 430, 390, 360, and 320 pixels.
+- Navigation destinations, homepage fragments, mobile menu open/close, and
+  keyboard focus.
+- Light and dark themes, including text contrast and theme persistence.
+- FAQ keyboard operation, `aria-expanded` state, and behavior without
+  JavaScript.
+- Login/Register placeholder messaging and absence of credential forms.
+- Anonymous redirects from Orders and Payments, authenticated access, and
+  staff-only dashboard access.
+- Horizontal scrolling, clipped content, footer links, and local SVG assets.
 
-- Django's secret key is loaded from an environment variable via the root `.env` file.
-- `.gitignore` excludes `.env` and other local environment files, while allowing `.env.example`.
-- The local SQLite database file and its journal files are excluded from Git.
-- Virtual environments and Python cache files are excluded from Git.
-- Orders and payments views require an authenticated Django user.
-- The application dashboard requires an active staff user.
-- Development media URLs are served by the URL configuration only when `DEBUG` is enabled.
+## Security Practices
 
-These are project configuration and access-control measures, not a complete production security audit or certification.
+- Django requires `DJANGO_SECRET_KEY` from the environment and rejects a
+  missing value or the example placeholder.
+- `.gitignore` excludes `.env` and `.env.*` while allowing `.env.example`.
+- `.gitignore` excludes `.venv/` and other common virtual-environment names.
+- The local SQLite database (`web/db.sqlite3`), journal, and SQLite WAL/SHM
+  files are ignored.
+- Django authentication middleware is enabled.
+- Orders and Payments require an authenticated Django user.
+- The application dashboard is staff-only; Django Administration uses
+  Django's own authorization.
+- Login and Register pages are informational placeholders and collect no
+  credentials.
+- Development media serving is added only when `DEBUG` is enabled.
 
-## Frontend Design
-
-The frontend uses a premium EdTech SaaS visual direction, with responsive layouts and a midnight navy, blue, violet and cyan palette. It includes light and dark modes, original SVG illustrations, shared template components and reusable CSS patterns. Keyboard focus, navigation controls and reduced-motion preferences are considered in the interface.
-
-No formal accessibility certification has been performed.
+These are source-level project practices, not a production security audit.
 
 ## Current Limitations
 
-- Customer registration and login are not implemented.
-- Assignment order creation and processing are not implemented.
-- Payment gateway integration and payment processing are not implemented.
-- Contact enquiry submission is not implemented.
-- Administrative CRUD functionality is not implemented.
-- API functionality is not implemented; the API directories are reserved placeholders.
-- The application is a development foundation, not a production-ready business platform.
+- Customer authentication is not implemented.
+- Customer registration is not implemented; Login and Register are
+  intentional placeholders.
+- Actual assignment order submission is not implemented. The protected
+  Orders page is a placeholder.
+- Payment processing and gateway integration are not implemented.
+- Official pricing information is pending company-provided details.
+- Contact enquiry processing and a working enquiry form are not implemented.
+- The customer workspace and dashboard-style content are illustrative;
+  demonstration content is not live customer data.
+- Administrative CRUD workflows are not implemented.
+- The `api/` directories contain placeholders, not API endpoints.
+- The project is under development and is not presented as a production-ready
+  business service.
 
-## Potential Future Development
+## Future Development
 
-Subject to future company requirements and project milestones, development may include:
-
-- Customer authentication and profile management.
-- Assignment order management.
-- Payment processing and related workflows.
-- Contact enquiry management.
-- Administrative CRUD functionality.
-- API development.
-- Production deployment.
+Future milestones may address customer authentication and registration,
+customer profiles, order submission and management, confirmed service and
+pricing content, enquiry handling, payment integration, administrative
+workflows, API endpoints, and production deployment. The scope and order of
+these changes remain subject to company requirements.
 
 ## Developer Information
 
 - **Developer:** Ronak Parmar
-- **GitHub:** [mr-ronak](https://github.com/mr-ronak)
+- **Project:** Class Assignment Help Redesign
+- **GitHub:** [github.com/mr-ronak](https://github.com/mr-ronak)

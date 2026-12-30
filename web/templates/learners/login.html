@@ -1,0 +1,31 @@
+{% extends 'base.html' %}
+{% block title %}Login Preview — Class Assignment Help{% endblock %}
+{% block meta_description %}Customer login is not available yet. This page is an informational preview and does not collect credentials.{% endblock %}
+{% block content %}
+<section class="auth-page auth-login-page">
+    <div class="container auth-shell">
+        <aside class="auth-visual auth-visual-login reveal">
+            <div class="auth-visual-pattern" aria-hidden="true"></div>
+            <a class="auth-brand" href="{% url 'content:home' %}" aria-label="Class Assignment Help home"><span class="auth-brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><rect x="4" y="4" width="32" height="32" rx="10" fill="currentColor"/><path d="M13 14h14M13 20h14M13 26h8" fill="none" stroke="white" stroke-width="2.4" stroke-linecap="round"/><circle cx="29" cy="26" r="3" fill="#06b6d4"/></svg></span><span><strong>Class</strong><small>Assignment Help</small></span></a>
+            <div class="auth-visual-copy"><span class="auth-visual-kicker">A space for learning</span><h2>Bring a little more clarity to your academic journey.</h2><p>A customer workspace is planned for a future milestone. This illustration is a concept preview, not a live account.</p></div>
+            <div class="auth-illustration" role="img" aria-label="Decorative illustration of organized academic tasks">
+                <div class="auth-orbit" aria-hidden="true"></div><div class="auth-sheet auth-sheet-back" aria-hidden="true"><span></span><span></span><span></span></div>
+                <div class="auth-sheet auth-sheet-front"><span class="auth-sheet-label">STUDY PLAN · CONCEPT</span><strong>One step at a time</strong><i><b></b></i><span class="auth-sheet-line"></span><span class="auth-sheet-line short"></span><span class="auth-check" aria-hidden="true">✓</span></div>
+                <span class="auth-spark auth-spark-one" aria-hidden="true">✦</span><span class="auth-spark auth-spark-two" aria-hidden="true">✦</span>
+            </div>
+            <p class="auth-visual-foot">Illustrative concept · No customer data</p>
+        </aside>
+        <div class="auth-content reveal">
+            <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="{% url 'content:home' %}">Home</a><span aria-hidden="true">/</span><a href="{% url 'learners:index' %}">My Account</a><span aria-hidden="true">/</span><span aria-current="page">Login preview</span></nav>
+            <div class="auth-content-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="14" rx="3"/><circle cx="12" cy="10" r="2.5"/><path d="M8 16c.8-1.5 2.1-2.2 4-2.2s3.2.7 4 2.2"/></svg></div>
+            <div class="eyebrow"><span></span> Customer access</div>
+            <h1>Welcome back.</h1>
+            <p class="auth-intro">The future customer workspace is being planned with organization and clarity in mind.</p>
+            <div class="auth-notice" role="status"><span class="auth-notice-dot" aria-hidden="true"></span><div><strong>Login is not available yet</strong><p>This page is a placeholder. Do not enter a password or other credentials.</p></div></div>
+            <div class="auth-link-stack"><a class="button button-primary button-large" href="{% url 'learners:register' %}">Explore Register preview <span aria-hidden="true">→</span></a><a class="button button-outline button-large" href="{% url 'learners:index' %}">Back to account overview</a></div>
+            <p class="auth-switch">Looking for information? <a href="{% url 'content:home' %}">Return to the homepage</a> or <a href="{% url 'enquiries:index' %}">visit the contact page</a>.</p>
+            <p class="auth-security-note"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 5 6v5c0 4.5 2.7 8 7 10 4.3-2 7-5.5 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg>No sign-in is performed and no credentials are collected.</p>
+        </div>
+    </div>
+</section>
+{% endblock %}

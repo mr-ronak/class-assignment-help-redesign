@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+{% block title %}Register Preview — Class Assignment Help{% endblock %}
+{% block meta_description %}Customer registration is not available yet. This page is an informational preview and does not collect personal information or credentials.{% endblock %}
+{% block content %}
+<section class="auth-page auth-register-page">
+    <div class="container auth-shell auth-shell-register">
+        <div class="auth-content reveal">
+            <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="{% url 'content:home' %}">Home</a><span aria-hidden="true">/</span><a href="{% url 'learners:index' %}">My Account</a><span aria-hidden="true">/</span><span aria-current="page">Register preview</span></nav>
+            <div class="auth-content-icon auth-content-icon-violet" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M3 20v-1a6 6 0 0 1 12 0v1M18 8v6m-3-3h6"/></svg></div>
+            <div class="eyebrow"><span></span> Your future workspace</div>
+            <h1>A thoughtful place to begin.</h1>
+            <p class="auth-intro">The planned customer area is intended to bring academic requests and account information into one organized experience.</p>
+            <div class="auth-notice auth-notice-violet" role="status"><span class="auth-notice-dot" aria-hidden="true"></span><div><strong>Registration is not available yet</strong><p>This is a placeholder preview. No personal information or credentials are requested.</p></div></div>
+            <div class="auth-link-stack"><a class="button button-primary button-large" href="{% url 'content:services' %}">Explore planned services <span aria-hidden="true">→</span></a><a class="button button-outline button-large" href="{% url 'learners:index' %}">Back to account overview</a></div>
+            <p class="auth-switch">Already have an account? <a href="{% url 'learners:login' %}">View the Login preview</a>.</p>
+            <p class="auth-switch"><a href="{% url 'content:home' %}">Return to homepage</a> · <a href="{% url 'enquiries:index' %}">Contact page</a></p>
+            <p class="auth-security-note"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 5 6v5c0 4.5 2.7 8 7 10 4.3-2 7-5.5 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg>No registration is performed and no information is collected.</p>
+        </div>
+        <aside class="auth-visual auth-visual-register reveal">
+            <div class="auth-visual-pattern" aria-hidden="true"></div>
+            <a class="auth-brand" href="{% url 'content:home' %}" aria-label="Class Assignment Help home"><span class="auth-brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><rect x="4" y="4" width="32" height="32" rx="10" fill="currentColor"/><path d="M13 14h14M13 20h14M13 26h8" fill="none" stroke="white" stroke-width="2.4" stroke-linecap="round"/><circle cx="29" cy="26" r="3" fill="#06b6d4"/></svg></span><span><strong>Class</strong><small>Assignment Help</small></span></a>
+            <div class="auth-visual-copy"><span class="auth-visual-kicker">Designed for clarity</span><h2>Make space for your next academic step.</h2><p>Registration and customer features will be introduced in a later milestone.</p></div>
+            <div class="register-benefit-list">
+                <div><span aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h5"/></svg></span><p><strong>Organize requirements</strong><small>A planned space for academic requests.</small></p></div>
+                <div><span aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 18V6m5 12V9m5 9V4m5 14v-7"/></svg></span><p><strong>See the next steps</strong><small>Progress tools are a future concept.</small></p></div>
+                <div><span aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16v12H8l-4 3zM8 9h8"/></svg></span><p><strong>Keep information together</strong><small>Communication features are planned.</small></p></div>
+            </div>
+            <p class="auth-visual-foot">Planned customer experience · Preview only</p>
+        </aside>
+    </div>
+</section>
+{% endblock %}

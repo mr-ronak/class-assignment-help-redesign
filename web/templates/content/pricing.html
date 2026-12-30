@@ -1,0 +1,41 @@
+{% extends 'base.html' %}
+{% block title %}Pricing Information — Class Assignment Help{% endblock %}
+{% block meta_description %}Official pricing for Class Assignment Help has not been provided yet. Review the current pricing information status and planned considerations.{% endblock %}
+{% block content %}
+<section class="page-hero pricing-page-hero">
+    <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="{% url 'content:home' %}">Home</a><span aria-hidden="true">/</span><span aria-current="page">Pricing</span></nav>
+        <div class="pricing-hero-layout">
+            <div class="pricing-hero-copy reveal"><div class="eyebrow"><span></span> Transparent information</div><h1>Pricing, without the guesswork.</h1><p>Official pricing has not been provided for this milestone. We will share confirmed details when they are available rather than publish placeholder prices.</p><div class="hero-actions"><a class="button button-primary" href="{% url 'enquiries:index' %}">Visit contact page <span aria-hidden="true">→</span></a><a class="button button-outline" href="{% url 'content:services' %}">Explore services</a></div></div>
+            <aside class="pricing-status-card reveal" aria-label="Pricing status: pending company information">
+                <div class="pricing-status-top"><span class="pricing-status-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/></svg></span><span class="status-pill"><i aria-hidden="true"></i> Information pending</span></div>
+                <p class="pricing-status-eyebrow">Current status</p><h2>Official prices are not available yet.</h2><p>This page is an informational placeholder. No fees, plans, or commercial terms are being advertised.</p>
+                <div class="pricing-status-foot"><span>Last updated</span><strong>Awaiting company details</strong></div>
+            </aside>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <div class="section-heading reveal"><div><div class="eyebrow"><span></span> What may shape a future quote</div><h2>Relevant details,<br><span class="text-gradient">not made-up tiers.</span></h2></div><p>The items below are possible considerations only. They are not confirmed pricing rules or a quote.</p></div>
+        <div class="pricing-factor-grid">
+            <article class="pricing-factor-card reveal"><span class="factor-index">01</span><div class="factor-icon blue" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h5"/></svg></div><h2>Request scope</h2><p>The requirements and intended kind of academic guidance may need to be understood.</p><span class="factor-note">Potential consideration</span></article>
+            <article class="pricing-factor-card reveal"><span class="factor-index">02</span><div class="factor-icon violet" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h2>Time and complexity</h2><p>Timing and complexity could be relevant if the company defines a future pricing approach.</p><span class="factor-note">Potential consideration</span></article>
+            <article class="pricing-factor-card reveal"><span class="factor-index">03</span><div class="factor-icon cyan" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4zM8 9h8M8 13h5"/></svg></div><h2>Support scope</h2><p>The kind and scope of support would need clear company-approved descriptions.</p><span class="factor-note">Potential consideration</span></article>
+        </div>
+        <p class="pricing-disclaimer">These examples are illustrative considerations only. They do not establish a pricing policy, amount, plan, discount, payment guarantee, or refund policy.</p>
+    </div>
+</section>
+
+<section class="section section-tint">
+    <div class="container pricing-next-layout">
+        <div class="pricing-next-copy reveal"><div class="eyebrow"><span></span> Next steps</div><h2>Explore the plan while details are prepared.</h2><p>Service categories are also planned and may change after company review. Order submission and payment processing are not available in this milestone.</p></div>
+        <div class="pricing-next-actions reveal"><a class="next-action-card" href="{% url 'content:services' %}"><span class="next-action-icon">01</span><span><strong>Explore planned services</strong><small>Review proposed categories</small></span><span aria-hidden="true">→</span></a><a class="next-action-card" href="{% url 'learners:index' %}"><span class="next-action-icon violet">02</span><span><strong>Account overview</strong><small>Login and Register previews</small></span><span aria-hidden="true">→</span></a><a class="next-action-card" href="{% url 'enquiries:index' %}"><span class="next-action-icon cyan">03</span><span><strong>Contact destination</strong><small>Informational page only</small></span><span aria-hidden="true">→</span></a></div>
+    </div>
+</section>
+
+<section class="pricing-bottom-cta">
+    <div class="container pricing-bottom-card reveal"><div class="pricing-bottom-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4zM4 7l8 6 8-6"/></svg></div><div><div class="eyebrow"><span></span> Need current information?</div><h2>Official contact details are not published yet.</h2><p>You can visit the contact placeholder for platform context. It does not collect or send enquiries.</p></div><a class="button button-primary" href="{% url 'enquiries:index' %}">Visit contact page <span aria-hidden="true">→</span></a></div>
+</section>
+{% endblock %}

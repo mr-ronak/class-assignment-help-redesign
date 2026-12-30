@@ -1,6 +1,4 @@
 (function () {
-    "document" in window && document.documentElement.classList.add("js");
-
     const header = document.querySelector("[data-header]");
     const menuToggle = document.querySelector(".nav-toggle");
     const navMenu = document.querySelector(".nav-menu");
@@ -23,7 +21,19 @@
         });
 
         navMenu.querySelectorAll("a").forEach(function (link) {
-            link.addEventListener("click", closeMenu);
+            link.addEventListener("click", function () {
+                closeMenu();
+                const destination = new URL(link.href, window.location.href);
+                if (destination.pathname === window.location.pathname && destination.hash) {
+                    const target = document.querySelector(destination.hash);
+                    if (target) {
+                        target.setAttribute("tabindex", "-1");
+                        window.setTimeout(function () {
+                            target.focus({ preventScroll: true });
+                        }, 0);
+                    }
+                }
+            });
         });
 
         document.addEventListener("keydown", function (event) {
@@ -56,11 +66,17 @@
     }
 
     document.querySelectorAll(".faq-item button").forEach(function (button) {
+        const answer = document.getElementById(button.getAttribute("aria-controls"));
+        if (answer) {
+            answer.hidden = button.getAttribute("aria-expanded") !== "true";
+        }
+
         button.addEventListener("click", function () {
             const expanded = button.getAttribute("aria-expanded") === "true";
-            const answer = document.getElementById(button.getAttribute("aria-controls"));
+            const controlledAnswer = document.getElementById(button.getAttribute("aria-controls"));
+            if (!controlledAnswer) return;
             button.setAttribute("aria-expanded", String(!expanded));
-            if (answer) answer.hidden = expanded;
+            controlledAnswer.hidden = expanded;
         });
     });
 
@@ -94,10 +110,14 @@
     }
 
     const path = window.location.pathname.replace(/\/+$/, "") || "/";
-    document.querySelectorAll(".nav-links a").forEach(function (link) {
-        const route = link.getAttribute("data-nav-route");
-        if (route === "home" && (path === "" || path === "/")) link.classList.add("active");
-        if (route === "contact" && path.endsWith("/contact")) link.classList.add("active");
+    document.querySelectorAll(".nav-links a[data-nav-route]").forEach(function (link) {
+        const isCurrentRoute = link.pathname.replace(/\/+$/, "") === path;
+        link.classList.toggle("active", isCurrentRoute);
+        if (isCurrentRoute && !link.hasAttribute("aria-current")) {
+            link.setAttribute("aria-current", "page");
+        } else if (!isCurrentRoute) {
+            link.removeAttribute("aria-current");
+        }
     });
 
     if (path === "" || path === "/") {
@@ -108,13 +128,28 @@
 
         function highlightSection() {
             let current = null;
+            const homeLink = document.querySelector('.nav-links a[data-nav-route="home"]');
             const offset = window.scrollY + 150;
             sections.forEach(function (section) {
                 if (section.offsetTop <= offset) current = section.id;
             });
             sectionLinks.forEach(function (link) {
-                link.classList.toggle("active", link.getAttribute("data-nav-section") === current);
+                const isCurrent = link.getAttribute("data-nav-section") === current;
+                link.classList.toggle("active", isCurrent);
+                if (isCurrent) {
+                    link.setAttribute("aria-current", "location");
+                    if (homeLink) {
+                        homeLink.classList.remove("active");
+                        homeLink.removeAttribute("aria-current");
+                    }
+                } else {
+                    link.removeAttribute("aria-current");
+                }
             });
+            if (!current && homeLink) {
+                homeLink.classList.add("active");
+                homeLink.setAttribute("aria-current", "page");
+            }
         }
         window.addEventListener("scroll", highlightSection, { passive: true });
         highlightSection();

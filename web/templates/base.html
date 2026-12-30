@@ -9,6 +9,7 @@
     <title>{% block title %}Class Assignment Help{% endblock %}</title>
     <script>
         (function () {
+            document.documentElement.classList.add("js");
             try {
                 var saved = localStorage.getItem("cah-theme");
                 var theme = saved || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
@@ -24,7 +25,7 @@
 </head>
 <body>
     <a class="skip-link" href="#main-content">Skip to main content</a>
-    {% include 'includes/navbar.html' %}
+    {% include 'includes/header.html' %}
     <main id="main-content" tabindex="-1">
         {% block content %}{% endblock %}
     </main>
