@@ -1,0 +1,37 @@
+{% load static %}
+<footer class="site-footer">
+    <div class="footer-grid container">
+        <div class="footer-brand">
+            <a class="brand brand-light" href="{% url 'content:home' %}">
+                <span class="brand-mark" aria-hidden="true">
+                    <svg viewBox="0 0 40 40"><rect x="4" y="4" width="32" height="32" rx="10" fill="currentColor"/><path d="M13 14h14M13 20h14M13 26h8" fill="none" stroke="white" stroke-width="2.4" stroke-linecap="round"/><circle cx="29" cy="26" r="3" fill="#06b6d4"/></svg>
+                </span>
+                <span class="brand-copy"><strong>Class</strong><small>Assignment Help</small></span>
+            </a>
+            <p>A modern academic support platform designed to make learning requirements easier to organize and manage.</p>
+        </div>
+        <div>
+            <h2>Platform</h2>
+            <a href="{% url 'content:home' %}#services">Services</a>
+            <a href="{% url 'content:home' %}#how-it-works">How it works</a>
+            <a href="{% url 'content:home' %}#about">About</a>
+            <a href="{% url 'content:home' %}#faq">FAQ</a>
+        </div>
+        <div>
+            <h2>Customer</h2>
+            <a href="{% url 'learners:index' %}">My account</a>
+            <a href="{% url 'orders:index' %}">Assignment orders</a>
+            <a href="{% url 'payments:index' %}">Payments</a>
+            <a href="{% url 'enquiries:index' %}">Contact</a>
+        </div>
+        <div>
+            <h2>Development</h2>
+            <p class="footer-status"><span></span> Platform under development</p>
+            <a class="back-top-link" href="#main-content">Back to top ↑</a>
+        </div>
+    </div>
+    <div class="footer-bottom container">
+        <p>&copy; {% now "Y" %} Class Assignment Help. All rights reserved.</p>
+        <p>Designed for the next milestone.</p>
+    </div>
+</footer>

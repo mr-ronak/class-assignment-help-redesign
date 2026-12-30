@@ -1,0 +1,207 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}Class Assignment Help — Academic Support Platform{% endblock %}
+
+{% block content %}
+<section class="announcement" aria-label="Development announcement">
+    <div class="container announcement-inner">
+        <span class="announcement-dot"></span>
+        <span>Platform under development</span>
+        <span class="announcement-divider"></span>
+        <span>Explore the initial frontend foundation</span>
+    </div>
+</section>
+
+<section class="hero" id="home">
+    <div class="hero-grid-pattern" aria-hidden="true"></div>
+    <div class="hero-glow hero-glow-one" aria-hidden="true"></div>
+    <div class="hero-glow hero-glow-two" aria-hidden="true"></div>
+    <div class="container hero-layout">
+        <div class="hero-content reveal">
+            <div class="eyebrow eyebrow-light"><span></span> Academic support, thoughtfully organized</div>
+            <h1>Learn Smarter.<br><span>Grow Further.</span><br>Achieve More.</h1>
+            <p>Discover a modern academic support experience designed to simplify learning, organize requirements and support your educational journey.</p>
+            <div class="hero-actions">
+                <a class="button button-primary button-large" href="{% url 'learners:index' %}">Get Started <span aria-hidden="true">→</span></a>
+                <a class="button button-ghost button-large" href="#services">Explore Services</a>
+            </div>
+            <div class="hero-meta">
+                <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg> Planned workspace</span>
+                <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg> Responsive experience</span>
+            </div>
+        </div>
+
+        <div class="hero-visual reveal" aria-label="Illustrative platform preview">
+            <div class="orbit orbit-one" aria-hidden="true"></div>
+            <div class="orbit orbit-two" aria-hidden="true"></div>
+            <div class="hero-window">
+                <div class="window-bar"><span></span><span></span><span></span><small>Learning workspace · Preview</small></div>
+                <div class="window-body">
+                    <aside class="preview-sidebar" aria-hidden="true">
+                        <b>CA</b><i class="active"></i><i></i><i></i><i></i>
+                    </aside>
+                    <div class="preview-main">
+                        <div class="preview-heading"><div><small>Overview</small><strong>My learning plan</strong></div><span class="preview-avatar">S</span></div>
+                        <div class="preview-progress">
+                            <span>Weekly progress</span>
+                            <div class="progress-track"><i></i></div>
+                            <strong>Demonstration</strong>
+                        </div>
+                        <div class="preview-cards">
+                            <div><span class="preview-icon blue">Aa</span><small>Active plans</small><strong>—</strong></div>
+                            <div><span class="preview-icon violet">✓</span><small>Completed</small><strong>—</strong></div>
+                            <div><span class="preview-icon cyan">◎</span><small>Upcoming</small><strong>—</strong></div>
+                        </div>
+                        <div class="preview-chart">
+                            <div class="chart-top"><span>Learning activity</span><small>Illustrative</small></div>
+                            <div class="chart-bars"><i style="height:38%"></i><i style="height:58%"></i><i style="height:48%"></i><i style="height:72%"></i><i style="height:64%"></i><i style="height:88%"></i><i style="height:76%"></i></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="floating-card floating-card-top"><span class="float-icon">A</span><div><small>Assignment hub</small><strong>Workspace preview</strong></div></div>
+            <div class="floating-card floating-card-bottom"><span class="float-icon cyan">✓</span><div><small>Request status</small><strong>Planned workflow</strong></div></div>
+        </div>
+    </div>
+</section>
+
+<section class="highlights" aria-label="Platform highlights">
+    <div class="container highlights-grid">
+        <div><span class="highlight-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM8 9h8M8 13h5"/></svg></span><p>Organized academic workflow</p></div>
+        <div><span class="highlight-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M5 21a7 7 0 0 1 14 0"/></svg></span><p>Dedicated customer panel</p></div>
+        <div><span class="highlight-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18H6zM9 7h6M9 11h6M9 15h4"/></svg></span><p>Assignment request management</p></div>
+        <div><span class="highlight-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v12H8l-4 4z"/></svg></span><p>Centralized communication</p></div>
+        <div><span class="highlight-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M8 22h8M12 19v3"/></svg></span><p>Responsive platform experience</p></div>
+    </div>
+</section>
+
+<section class="section" id="services">
+    <div class="container">
+        <div class="section-heading reveal">
+            <div><div class="eyebrow"><span></span> Planned capabilities</div><h2>One workspace for every<br><span class="text-gradient">academic need.</span></h2></div>
+            <p>Explore the proposed service categories planned for future platform milestones.</p>
+        </div>
+        <div class="bento-grid">
+            <article class="service-card service-card-featured reveal">
+                <div class="service-icon blue"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5V4.5h16v15H4Z"/><path d="M8 9h8M8 13h5"/></svg></div>
+                <div><span class="service-label">Core planning</span><h3>Assignment Guidance</h3><p>Structure requirements, organize priorities and plan the next steps of an assignment.</p></div>
+                <span class="service-arrow">↗</span>
+            </article>
+            <article class="service-card reveal">
+                <div class="service-icon violet"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m14.5 14.5 5 5M8 10h4M10 8v4"/></svg></div>
+                <span class="service-label">Research</span><h3>Research Support</h3><p>Plan sources, themes and a clear direction for academic research.</p>
+            </article>
+            <article class="service-card reveal">
+                <div class="service-icon cyan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 9-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg></div>
+                <span class="service-label">Technology</span><h3>Programming &amp; Technical Learning</h3><p>Organize coding concepts and break technical work into manageable milestones.</p>
+            </article>
+            <article class="service-card reveal">
+                <div class="service-icon amber"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v18H5zM8 7h8M8 11h8M8 15h5"/></svg></div>
+                <span class="service-label">Planning</span><h3>Academic Planning</h3><p>Create timelines, track dependencies and prepare for upcoming requirements.</p>
+            </article>
+            <article class="service-card reveal">
+                <div class="service-icon green"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h7v14H3zM14 5h7v14h-7zM7 9h0M17.5 9h0"/></svg></div>
+                <span class="service-label">Learning</span><h3>Subject Understanding</h3><p>Transform complex subjects into focused notes and understandable learning sequences.</p>
+            </article>
+            <article class="service-card reveal">
+                <div class="service-icon rose"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM8 9h8M8 13h3M15 13h1"/></svg></div>
+                <span class="service-label">Resources</span><h3>Learning Resources</h3><p>Keep useful materials, references and plans in one consistent workspace.</p>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section class="section section-tint" id="how-it-works">
+    <div class="container">
+        <div class="section-heading section-heading-center reveal"><div class="eyebrow"><span></span> Future workflow</div><h2>A clear path from idea<br>to <span class="text-gradient">organized progress.</span></h2><p>This is the planned workflow for future milestones.</p></div>
+        <div class="steps">
+            <article class="step-card reveal"><div class="step-number">01</div><div class="step-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M5 21a7 7 0 0 1 14 0"/></svg></div><h3>Create an account</h3><p>Begin with a customer profile and a dedicated personal workspace.</p></article>
+            <article class="step-card reveal"><div class="step-number">02</div><div class="step-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v18H5zM8 7h8M8 11h8M8 15h5"/></svg></div><h3>Share requirements</h3><p>Describe academic needs, priorities and useful supporting details.</p></article>
+            <article class="step-card reveal"><div class="step-number">03</div><div class="step-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.34-5.66M4 4v6h6"/></svg></div><h3>Review &amp; manage</h3><p>Review requests and organize the work in a clear request module.</p></article>
+            <article class="step-card reveal"><div class="step-number">04</div><div class="step-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg></div><h3>Track progress</h3><p>Follow request status through a future customer panel.</p></article>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="about">
+    <div class="container split-layout">
+        <div class="about-visual reveal">
+            <div class="about-orb"></div>
+            <svg class="about-illustration" viewBox="0 0 560 420" role="img" aria-label="Illustration of a digital learning workspace">
+                <rect x="70" y="55" width="420" height="310" rx="24" fill="var(--surface)" stroke="var(--border)" stroke-width="2"/>
+                <rect x="70" y="55" width="420" height="48" rx="24" fill="var(--navy)"/>
+                <circle cx="95" cy="79" r="5" fill="#ef4444"/><circle cx="112" cy="79" r="5" fill="#f59e0b"/><circle cx="129" cy="79" r="5" fill="#10b981"/>
+                <rect x="95" y="125" width="92" height="215" rx="14" fill="var(--surface-soft)"/>
+                <rect x="112" y="145" width="58" height="8" rx="4" fill="var(--electric)"/><rect x="112" y="175" width="42" height="8" rx="4" fill="var(--border)"/><rect x="112" y="205" width="48" height="8" rx="4" fill="var(--border)"/><rect x="112" y="235" width="35" height="8" rx="4" fill="var(--border)"/>
+                <rect x="210" y="125" width="255" height="105" rx="16" fill="var(--surface-soft)"/>
+                <circle cx="250" cy="176" r="26" fill="#2563eb" opacity=".16"/><path d="M250 160v32M234 176h32" stroke="#2563eb" stroke-width="6" stroke-linecap="round"/>
+                <rect x="294" y="151" width="130" height="10" rx="5" fill="var(--text)"/>
+                <rect x="294" y="174" width="105" height="8" rx="4" fill="var(--border)"/><rect x="294" y="194" width="145" height="8" rx="4" fill="var(--border)"/>
+                <rect x="210" y="250" width="118" height="90" rx="16" fill="#7c3aed" opacity=".12"/><rect x="347" y="250" width="118" height="90" rx="16" fill="#06b6d4" opacity=".12"/>
+                <path d="M235 312l18-25 17 12 24-30" fill="none" stroke="#7c3aed" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="387" cy="295" r="12" fill="#06b6d4"/><rect x="374" y="315" width="54" height="8" rx="4" fill="#06b6d4" opacity=".5"/>
+            </svg>
+        </div>
+        <div class="split-copy reveal">
+            <div class="eyebrow"><span></span> About the platform</div>
+            <h2>Built around clarity,<br><span class="text-gradient">not complexity.</span></h2>
+            <p>Class Assignment Help is a planned modular platform for organizing academic requirements, learning resources and customer activity in one focused experience.</p>
+            <ul class="check-list">
+                <li><span>✓</span><div><strong>Planned customer experience</strong><p>Account, order and payment modules in a unified customer workspace.</p></div></li>
+                <li><span>✓</span><div><strong>Modular academic management</strong><p>Independent areas designed to remain clear as the platform grows.</p></div></li>
+                <li><span>✓</span><div><strong>Readable and maintainable</strong><p>A consistent foundation for future Django milestones.</p></div></li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section class="section section-tint" id="benefits">
+    <div class="container">
+        <div class="section-heading reveal"><div><div class="eyebrow"><span></span> Design goals</div><h2>Why this platform<br><span class="text-gradient">feels different.</span></h2></div><p>Principles shaping the interface, not guarantees about future outcomes.</p></div>
+        <div class="feature-grid">
+            <article class="feature-card reveal"><span>01</span><h3>Simple user experience</h3><p>Clear hierarchy and familiar patterns reduce visual complexity.</p></article>
+            <article class="feature-card reveal"><span>02</span><h3>Organized requests</h3><p>Academic requirements are planned as structured, manageable records.</p></article>
+            <article class="feature-card reveal"><span>03</span><h3>Responsive interface</h3><p>Layouts adapt naturally across desktop, tablet and mobile screens.</p></article>
+            <article class="feature-card reveal"><span>04</span><h3>Dedicated modules</h3><p>Accounts, orders, payments and enquiries remain conceptually separated.</p></article>
+            <article class="feature-card reveal"><span>05</span><h3>Privacy-conscious</h3><p>The interface avoids collecting sensitive information before modules exist.</p></article>
+            <article class="feature-card reveal"><span>06</span><h3>Maintainable foundation</h3><p>Reusable templates, CSS variables and vanilla JavaScript support future growth.</p></article>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="customer-preview">
+    <div class="container">
+        <div class="section-heading reveal"><div><div class="eyebrow"><span></span> Customer Panel Preview</div><h2>Everything planned in<br><span class="text-gradient">one clear workspace.</span></h2></div><p>Demonstration interface for the future customer panel. No real transactions or customer records are shown.</p></div>
+        <div class="dashboard-preview reveal">
+            <aside class="dash-sidebar"><div class="dash-logo">CA</div><span class="active">⌂</span><span>▦</span><span>◫</span><span>◎</span><span>⚙</span></aside>
+            <div class="dash-content">
+                <div class="dash-header"><div><small>Demonstration data</small><h3>Good morning, Learner</h3></div><span class="dash-avatar">S</span></div>
+                <div class="dash-stats"><article><small>Account overview</small><strong>—</strong><span>Profile status</span></article><article><small>Assignment requests</small><strong>—</strong><span>Requests shown</span></article><article><small>Order status</small><strong>Not available</strong><span>Future module</span></article><article><small>Payment management</small><strong>Not available</strong><span>Future module</span></article></div>
+                <div class="dash-panels"><div class="dash-activity"><div class="chart-top"><strong>Recent activity</strong><small>Illustrative</small></div><div class="activity-empty"><span>◎</span><p><strong>No activity yet</strong><br>This is a demonstration preview.</p></div></div><div class="dash-progress"><strong>Workspace progress</strong><div class="ring"><span>—</span></div><small>Preview only</small></div></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section section-tint" id="faq">
+    <div class="container faq-layout">
+        <div class="faq-intro reveal"><div class="eyebrow"><span></span> Frequently asked</div><h2>Questions,<br><span class="text-gradient">answered clearly.</span></h2><p>Important answers about the current development milestone and future plans.</p><a class="text-link" href="{% url 'enquiries:index' %}">View contact page <span>→</span></a></div>
+        <div class="faq-list reveal">
+            <article class="faq-item"><h3><button type="button" aria-expanded="true" aria-controls="faq-answer-1"><span>What is Class Assignment Help?</span><i></i></button></h3><div class="faq-answer" id="faq-answer-1"><p>It is an academic support platform currently under frontend initialization, with account, order, payment and enquiry areas planned for future milestones.</p></div></article>
+            <article class="faq-item"><h3><button type="button" aria-expanded="false" aria-controls="faq-answer-2"><span>How will the customer panel work?</span><i></i></button></h3><div class="faq-answer" id="faq-answer-2" hidden><p>The future panel will provide account, request, order and payment areas. Authentication and customer functionality are not implemented yet.</p></div></article>
+            <article class="faq-item"><h3><button type="button" aria-expanded="false" aria-controls="faq-answer-3"><span>How can I submit academic requirements?</span><i></i></button></h3><div class="faq-answer" id="faq-answer-3" hidden><p>Requirement submission is planned for a future module. This milestone does not provide a working order or enquiry form.</p></div></article>
+            <article class="faq-item"><h3><button type="button" aria-expanded="false" aria-controls="faq-answer-4"><span>Will I be able to track my requests?</span><i></i></button></h3><div class="faq-answer" id="faq-answer-4" hidden><p>Request tracking is part of the planned customer workflow, but it is not available in the current initialization milestone.</p></div></article>
+            <article class="faq-item"><h3><button type="button" aria-expanded="false" aria-controls="faq-answer-5"><span>Is the payment module currently available?</span><i></i></button></h3><div class="faq-answer" id="faq-answer-5" hidden><p>No. The payment page is an informative frontend placeholder and does not collect payment details or process transactions.</p></div></article>
+            <article class="faq-item"><h3><button type="button" aria-expanded="false" aria-controls="faq-answer-6"><span>How can I contact the platform?</span><i></i></button></h3><div class="faq-answer" id="faq-answer-6" hidden><p>You can explore the contact page for current information. The working enquiry form will be introduced in a later milestone.</p></div></article>
+        </div>
+    </div>
+</section>
+
+<section class="cta-section">
+    <div class="container cta-card reveal">
+        <div class="cta-grid" aria-hidden="true"></div><div class="cta-glow" aria-hidden="true"></div>
+        <div class="cta-copy"><div class="eyebrow eyebrow-light"><span></span> The platform begins here</div><h2>Ready to explore the<br>future workspace?</h2><p>Discover the planned platform structure and see how the initial module foundation comes together.</p></div>
+        <div class="cta-actions"><a class="button button-white button-large" href="{% url 'learners:index' %}">Explore Platform <span>→</span></a><a class="button button-outline-light button-large" href="{% url 'enquiries:index' %}">Contact Us</a></div>
+    </div>
+</section>
+{% endblock %}
